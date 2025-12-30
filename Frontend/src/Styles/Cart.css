@@ -1,0 +1,121 @@
+/* Cart.css */
+
+.cart-page {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 1.5rem;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.cart-page h1 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  font-size: 2rem;
+  color: #222;
+}
+
+/* Table */
+.cart-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 1.5rem;
+}
+
+.cart-table th,
+.cart-table td {
+  border: 1px solid #ddd;
+  padding: 0.75rem;
+  text-align: left;
+}
+
+.cart-table th {
+  background: #f5f5f5;
+  font-weight: 600;
+}
+
+.cart-table td input {
+  width: 60px;
+  padding: 0.25rem;
+  text-align: center;
+}
+
+/* Summary */
+.cart-summary {
+  text-align: right;
+  font-size: 1.1rem;
+  margin-top: 1rem;
+}
+
+.cart-summary p {
+  margin-bottom: 0.5rem;
+}
+
+.cart-summary button {
+  padding: 0.5rem 1rem;
+  background: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.cart-summary button:hover {
+  background: #0056b3;
+}
+
+/* Action buttons inside table */
+.cart-table button {
+  padding: 0.3rem 0.6rem;
+  background: #dc3545;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+.cart-table button:hover {
+  background: #b02a37;
+}
+.cart-page {
+  padding: 1rem;
+}
+
+.cart-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.cart-table th,
+.cart-table td {
+  border: 1px solid #ddd;
+  padding: 0.75rem;
+  text-align: center;
+}
+
+.cart-summary {
+  margin-top: 1rem;
+  text-align: right;
+}
+
+/* Mobile view */
+@media (max-width: 768px) {
+  .cart-table {
+    display: block;
+    overflow-x: auto; /* horizontal scroll if needed */
+    white-space: nowrap;
+  }
+
+  .cart-summary {
+    text-align: center;
+  }
+
+  .cart-table th,
+  .cart-table td {
+    font-size: 0.9rem;
+    padding: 0.5rem;
+  }
+}

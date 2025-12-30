@@ -1,0 +1,161 @@
+export const BooksInfo = [
+    {
+        id: 1,
+        title: "The Midnight Library",
+        author: "Matt Haig",
+        price: 16.99,
+        category: "Fiction",
+        rating: 4.5,
+        description: "Between life and death there is a library, and within that library, the shelves go on forever. Every book provides a chance to try another life you could have lived.",
+        coverUrl: "https://images.unsplash.com/photo-1544947950-fa07a98d237f?w=400&h=600&fit=crop",
+        isbn: "978-0525559474",
+        publishYear: 2020
+    },
+    {
+        id: 2,
+        title: "Atomic Habits",
+        author: "James Clear",
+        price: 14.99,
+        category: "Self-Help",
+        rating: 5,
+        description: "No matter your goals, Atomic Habits offers a proven framework for improving every day. This book will reshape the way you think about progress and success.",
+        coverUrl: "https://images.unsplash.com/photo-1589829085413-56de8ae18c73?w=400&h=600&fit=crop",
+        isbn: "978-0735211292",
+        publishYear: 2018
+    },
+    {
+        id: 3,
+        title: "Where the Crawdads Sing",
+        author: "Delia Owens",
+        price: 15.99,
+        category: "Mystery",
+        rating: 4.8,
+        description: "For years, rumors of the 'Marsh Girl' have haunted Barkley Cove. So in late 1969, when handsome Chase Andrews is found dead, the locals immediately suspect Kya Clark.",
+        coverUrl: "https://images.unsplash.com/photo-1512820790803-83ca734da794?w=400&h=600&fit=crop",
+        isbn: "978-0735219090",
+        publishYear: 2018
+    },
+    {
+        id: 4,
+        title: "Educated",
+        author: "Tara Westover",
+        price: 17.99,
+        category: "Biography",
+        rating: 4.7,
+        description: "An unforgettable memoir about a young girl who, kept out of school, leaves her survivalist family and goes on to earn a PhD from Cambridge University.",
+        coverUrl: "https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=400&h=600&fit=crop",
+        isbn: "978-0399590504",
+        publishYear: 2018
+    },
+    {
+        id: 5,
+        title: "The Silent Patient",
+        author: "Alex Michaelides",
+        price: 13.99,
+        category: "Thriller",
+        rating: 4.6,
+        description: "Alicia Berenson's life is seemingly perfect. One evening her husband Gabriel returns home late, and Alicia shoots him five times in the face, and then never speaks another word.",
+        coverUrl: "https://images.unsplash.com/photo-1543002588-bfa74002ed7e?w=400&h=600&fit=crop",
+        isbn: "978-1250301697",
+        publishYear: 2019
+    },
+    {
+        id: 6,
+        title: "Project Hail Mary",
+        author: "Andy Weir",
+        price: 18.99,
+        category: "Science Fiction",
+        rating: 4.9,
+        description: "A lone astronaut must save the earth from disaster in this incredible new science-based thriller from the author of The Martian.",
+        coverUrl: "https://images.unsplash.com/photo-1532012197267-da84d127e765?w=400&h=600&fit=crop",
+        isbn: "978-0593135204",
+        publishYear: 2021
+    },
+    {
+        id: 7,
+        title: "The Song of Achilles",
+        author: "Madeline Miller",
+        price: 16.50,
+        category: "Historical Fiction",
+        rating: 4.8,
+        description: "A thrilling, profoundly moving, and utterly unique retelling of the legend of Achilles and the Trojan War from the perspective of Patroclus.",
+        coverUrl: "https://images.unsplash.com/photo-1457369804613-52c61a468e7d?w=400&h=600&fit=crop",
+        isbn: "978-0062060624",
+        publishYear: 2011
+    },
+    {
+        id: 8,
+        title: "Sapiens",
+        author: "Yuval Noah Harari",
+        price: 19.99,
+        category: "History",
+        rating: 4.7,
+        description: "From a renowned historian comes a groundbreaking narrative of humanity's creation and evolution that explores the ways in which biology and history have defined us.",
+        coverUrl: "https://images.unsplash.com/photo-1495640452828-3df6795cf69b?w=400&h=600&fit=crop",
+        isbn: "978-0062316097",
+        publishYear: 2015
+    },
+    {
+        id: 9,
+        title: "The Seven Husbands of Evelyn Hugo",
+        author: "Taylor Jenkins Reid",
+        price: 15.50,
+        category: "Romance",
+        rating: 4.9,
+        description: "Aging and reclusive Hollywood movie icon Evelyn Hugo is finally ready to tell the truth about her glamorous and scandalous life.",
+        coverUrl: "https://images.unsplash.com/photo-1516979187457-637abb4f9353?w=400&h=600&fit=crop",
+        isbn: "978-1501161933",
+        publishYear: 2017
+    },
+    {
+        id: 10,
+        title: "Dune",
+        author: "Frank Herbert",
+        price: 17.99,
+        category: "Science Fiction",
+        rating: 4.8,
+        description: "Set on the desert planet Arrakis, Dune is the story of the boy Paul Atreides, heir to a noble family tasked with ruling this inhospitable world.",
+        coverUrl: "https://images.unsplash.com/photo-1509021436665-8f07dbf5bf1d?w=400&h=600&fit=crop",
+        isbn: "978-0441172719",
+        publishYear: 1965
+    },
+    {
+        id: 11,
+        title: "The Psychology of Money",
+        author: "Morgan Housel",
+        price: 14.99,
+        category: "Finance",
+        rating: 4.6,
+        description: "Doing well with money isn't necessarily about what you know. It's about how you behave. And behavior is hard to teach, even to really smart people.",
+        coverUrl: "https://images.unsplash.com/photo-1553729459-efe14ef6055d?w=400&h=600&fit=crop",
+        isbn: "978-0857197689",
+        publishYear: 2020
+    },
+    {
+        id: 12,
+        title: "The Invisible Life of Addie LaRue",
+        author: "V.E. Schwab",
+        price: 16.99,
+        category: "Fantasy",
+        rating: 4.7,
+        description: "A Life No One Will Remember. A Story You Will Never Forget. France, 1714: in a moment of desperation, a young woman makes a Faustian bargain to live forever.",
+        coverUrl: "https://images.unsplash.com/photo-1519682337058-a94d519337bc?w=400&h=600&fit=crop",
+        isbn: "978-0765387561",
+        publishYear: 2020
+    }
+]
+
+export const categories = [
+    "All",
+    "Fiction",
+    "Science Fiction",
+    "Mystery",
+    "Thriller",
+    "Romance",
+    "Fantasy",
+    "Biography",
+    "History",
+    "Self-Help",
+    "Finance",
+    "Historical Fiction"
+];

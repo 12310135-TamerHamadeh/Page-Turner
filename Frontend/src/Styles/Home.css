@@ -1,0 +1,73 @@
+:root{
+  --bg: #f7f7f7;
+  --primary: #7c3aed; /* purple-ish */
+  --primary-foreground: #ffffff;
+  --foreground: #0f172a;
+  --muted-foreground: #6b7280;
+  --secondary: #e6e6fa;
+  --book-cream: #fff8e7;
+  --accent: #06b6d4;
+  --container-max: 1200px;
+}
+
+/* Layout helpers */
+.home{ min-height:100vh; display:flex; flex-direction:column; background:var(--bg); }
+.main{ flex:1; }
+.container{ max-width:var(--container-max); margin:0 auto; padding:0 1rem; }
+.center{ text-align:center; }
+.text-center{ text-align:center; }
+
+/* Hero */
+.hero-section{
+  background: linear-gradient(135deg, var(--book-cream) 0%, var(--bg) 50%, var(--secondary) 100%);
+  padding:4rem 0;
+}
+@media(min-width:768px){ .hero-section{ padding:6rem 0; } }
+
+.hero-content{ max-width:48rem; }
+.title{ font-family: Georgia, 'Times New Roman', serif; font-size:2.5rem; line-height:1.02; color:var(--foreground); margin-bottom:1rem; font-weight:700; }
+@media(min-width:768px){ .title{ font-size:3.5rem; } }
+@media(min-width:1024px){ .title{ font-size:4rem; } }
+.title-accent{ display:block; color:var(--primary); }
+
+.lead{ font-size:1.125rem; color:var(--muted-foreground); margin-bottom:1.5rem; max-width:40rem; }
+
+.hero-actions{ display:flex; flex-direction:column; gap:0.75rem; }
+@media(min-width:640px){ .hero-actions{ flex-direction:row; } }
+
+.btn{ border-radius:0.5rem; padding:0.5rem 0.75rem; font-weight:600; cursor:pointer; border:none; }
+.btn-primary{ background:var(--primary); color:var(--primary-foreground); display:inline-flex; gap:0.5rem; }
+.btn-white{ background:#ffffff; color:var(--primary); display:inline-flex; }
+
+/* Features */
+.features-section{ padding:4rem 0; background:var(--bg); }
+.features-grid{ display:grid; grid-template-columns:1fr; gap:2rem; }
+@media(min-width:768px){ .features-grid{ grid-template-columns:repeat(3,1fr); } }
+.feature{ text-align:center; display:flex; flex-direction:column; gap:1rem; align-items:center; }
+.icon-circle{ width:4rem; height:4rem; border-radius:9999px; display:inline-flex; align-items:center; justify-content:center; background: rgba(124,58,237,0.08); }
+.icon{ width:2rem; height:2rem; color:var(--primary); }
+.feature-title{ font-weight:600; font-size:1.125rem; color:var(--foreground); }
+.feature-desc{ color:var(--muted-foreground); text-align:center; max-width:18rem; }
+
+/* Featured books */
+.featured-books-section{ padding:4rem 0; background: rgba(124,58,237,0.08); }
+.section-header{ text-align:center; margin-bottom:2rem; }
+.section-title{ font-family: Georgia, 'Times New Roman', serif; font-size:2rem; font-weight:700; color:var(--foreground); margin-bottom:0.5rem; }
+.section-sub{ color:var(--muted-foreground); max-width:40rem; margin:0 auto; }
+.cards-grid{ display:grid; grid-template-columns:1fr; gap:1.25rem; margin-bottom:2rem; }
+@media(min-width:640px){ .cards-grid{ grid-template-columns:repeat(2,1fr); } }
+@media(min-width:1024px){ .cards-grid{ grid-template-columns:repeat(4,1fr); } }
+.btn-primary-outline{ background:var(--primary); color:white; padding:0.5rem 0.75rem; border-radius:0.5rem; font-weight:700; }
+
+/* Community */
+.community-section{ padding:5rem 0; background: linear-gradient(90deg,var(--primary), var(--accent)); color:var(--primary-foreground); }
+.community-title{ font-family: Georgia, 'Times New Roman', serif; font-size:1.75rem; font-weight:700; margin-bottom:0.75rem; }
+.community-sub{ font-size:1rem; opacity:0.95; max-width:40rem; margin:0 auto 1rem; }
+
+/* Misc */
+.text-muted{ color:var(--muted-foreground); }
+
+/* Utility */
+.mb-8{ margin-bottom:2rem; }
+
+/* Keep the Card component free to style itself. This CSS only handles layout for the page. */
